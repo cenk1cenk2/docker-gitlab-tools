@@ -10,13 +10,13 @@ include:
     ref: references@1.5.0
     file: /references/workflow.gitlab-ci.yml
   - project: devops/pipelines
-    ref: semantic-release@3.0.0
+    ref: semantic-release@3.0.1
     file: /semantic-release/publish.gitlab-ci.yml
   - project: devops/pipelines
-    ref: buildah@2.3.0
+    ref: buildah@2.4.0
     file: /buildah/build.gitlab-ci.yml
   - project: devops/pipelines
-    ref: buildah@2.3.0
+    ref: buildah@2.4.0
     file: /buildah/registry-dockerhub.gitlab-ci.yml
   - project: devops/pipelines
     ref: docker@2.0.1
